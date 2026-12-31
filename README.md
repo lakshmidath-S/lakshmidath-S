@@ -55,10 +55,10 @@ Currently, I'm focused on becoming a strong software engineer through consistent
 
 <!--NEETCODE:START-->
 <p align="center">
-  <img src="./assets/neetcode-progress.svg" alt="NeetCode progress: 292/300" />
+  <img src="./assets/neetcode-progress.svg" alt="NeetCode progress: 293/300" />
 </p>
-<p align="center"><code>███████████████████░</code>  <b>292 / 300</b> (97%)</p>
-<p align="center"><sub>Auto-updated from <a href="https://github.com/lakshmidath-S/neetcode-submissions">neetcode-submissions</a> · last synced 2026-12-30 UTC</sub></p>
+<p align="center"><code>████████████████████</code>  <b>293 / 300</b> (98%)</p>
+<p align="center"><sub>Auto-updated from <a href="https://github.com/lakshmidath-S/neetcode-submissions">neetcode-submissions</a> · last synced 2026-12-31 UTC</sub></p>
 <!--NEETCODE:END-->
 
 
